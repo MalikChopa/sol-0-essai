@@ -10,3 +10,4 @@ Chaque première fois a un tag Git ; le lien ouvre l'image de la console à cet 
 - **Sol 0046**, epoch 2 · Première tempête de poussière / First dust storm · `m-e2-sol0046-first-storm` · [console.gif](https://raw.githubusercontent.com/MalikChopa/sol-0-essai/m-e2-sol0046-first-storm/console.gif)
 - **Sol 0073**, epoch 2 · Entrée au stade 3 : ENERGY / Entered stage 3: ENERGY · `m-e2-sol0073-first-stage-3` · [console.gif](https://raw.githubusercontent.com/MalikChopa/sol-0-essai/m-e2-sol0073-first-stage-3/console.gif)
 - **Sol 0074**, epoch 2 · Première conduite de nuit / First night drive · `m-e2-sol0074-first-night_drive` · [console.gif](https://raw.githubusercontent.com/MalikChopa/sol-0-essai/m-e2-sol0074-first-night_drive/console.gif)
+- **Sol 0097**, epoch 2 · Première panne de batterie / First battery breakdown · `m-e2-sol0097-first-breakdown` · [console.gif](https://raw.githubusercontent.com/MalikChopa/sol-0-essai/m-e2-sol0097-first-breakdown/console.gif)
